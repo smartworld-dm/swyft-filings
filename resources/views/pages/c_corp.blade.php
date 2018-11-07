@@ -712,6 +712,7 @@
 					<div class="box pt-5 pb-2">
 						<h3 class="text-center mb-4">Let's Get Started</h3>
 						<form>
+							@csrf
 							<div class="form-group mx-xl-5 mx-3 d-flex flex-column">
 								<select name="name-search-location" class="custom-select form-control d-block">
 									<option value="" selected="">CHOOSE YOUR STATE OF FORMATION</option>
